@@ -1,0 +1,21 @@
+test_empty_queue_actions_are_graceful (tests.test_cli.CliTests.test_empty_queue_actions_are_graceful) ... ok
+test_end_of_input_exits_cleanly (tests.test_cli.CliTests.test_end_of_input_exits_cleanly) ... ok
+test_full_session (tests.test_cli.CliTests.test_full_session) ... ok
+test_invalid_inputs_do_not_crash (tests.test_cli.CliTests.test_invalid_inputs_do_not_crash) ... ok
+test_concurrent_workers_never_lose_or_duplicate_patients (tests.test_triage_queue.ConcurrencyTests.test_concurrent_workers_never_lose_or_duplicate_patients) ... ok
+test_empty_queue_errors_are_descriptive_and_recoverable (tests.test_triage_queue.OperationTests.test_empty_queue_errors_are_descriptive_and_recoverable) ... ok
+test_enqueue_rejects_non_patients (tests.test_triage_queue.OperationTests.test_enqueue_rejects_non_patients) ... ok
+test_list_queue_is_a_snapshot (tests.test_triage_queue.OperationTests.test_list_queue_is_a_snapshot) ... ok
+test_peek_does_not_remove (tests.test_triage_queue.OperationTests.test_peek_does_not_remove) ... ok
+test_stats_counts_per_level (tests.test_triage_queue.OperationTests.test_stats_counts_per_level) ... ok
+test_fields_and_default_arrival_time (tests.test_triage_queue.PatientModelTests.test_fields_and_default_arrival_time) ... ok
+test_rejects_invalid_data (tests.test_triage_queue.PatientModelTests.test_rejects_invalid_data) ... ok
+test_critical_arriving_later_goes_ahead_of_waiting_2_and_3 (tests.test_triage_queue.PriorityOrderTests.test_critical_arriving_later_goes_ahead_of_waiting_2_and_3) ... ok
+test_fifo_within_same_level (tests.test_triage_queue.PriorityOrderTests.test_fifo_within_same_level) ... ok
+test_level_1_before_2_before_3_regardless_of_arrival (tests.test_triage_queue.PriorityOrderTests.test_level_1_before_2_before_3_regardless_of_arrival) ... ok
+test_mixed_sequence_keeps_fifo_inside_each_level (tests.test_triage_queue.PriorityOrderTests.test_mixed_sequence_keeps_fifo_inside_each_level) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.005s
+
+OK
