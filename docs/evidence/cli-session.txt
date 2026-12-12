@@ -1,0 +1,106 @@
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del paciente: Nivel de triaje (1 = crítico, 2 = urgente, 3 = estándar): Registrado: Marta (nivel 3 · estándar, llegada 15:06:44). En espera: 1.
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del paciente: Nivel de triaje (1 = crítico, 2 = urgente, 3 = estándar): Registrado: Pedro (nivel 2 · urgente, llegada 15:06:44). En espera: 2.
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del paciente: Nivel de triaje (1 = crítico, 2 = urgente, 3 = estándar): Registrado: Lucía (nivel 1 · crítico, llegada 15:06:44). En espera: 3.
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5):  1. Lucía (nivel 1 · crítico, llegada 15:06:44)
+ 2. Pedro (nivel 2 · urgente, llegada 15:06:44)
+ 3. Marta (nivel 3 · estándar, llegada 15:06:44)
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): En espera — nivel 1 (crítico): 1 · nivel 2 (urgente): 1 · nivel 3 (estándar): 1 · total: 3
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Siguiente paciente: Lucía (nivel 1 · crítico, llegada 15:06:44)
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Siguiente paciente: Pedro (nivel 2 · urgente, llegada 15:06:44)
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Siguiente paciente: Marta (nivel 3 · estándar, llegada 15:06:44)
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): No hay pacientes en espera.
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Opción no válida. Escribe un número del 1 al 5.
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del paciente: Nivel de triaje (1 = crítico, 2 = urgente, 3 = estándar): No se registró al paciente: El nombre del paciente es obligatorio.
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del paciente: Nivel de triaje (1 = crítico, 2 = urgente, 3 = estándar): No se registró al paciente: El nivel de triaje debe ser 1 (crítico), 2 (urgente) o 3 (estándar).
+
+=== Triaje de urgencias ===
+1. Añadir paciente
+2. Llamar al siguiente paciente
+3. Ver cola actual
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Saliendo del gestor de triaje.
